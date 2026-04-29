@@ -1,0 +1,21 @@
+import tkinter as tk
+
+window = tk.Tk()
+window.title("Tkinter Sample Window")
+window.geometry("300x300")
+
+greeting = tk.Label(text="Hello User", fg="black", bg="white")
+button = tk.Button(text="Click me", bg="black", fg="white")
+entry = tk.Entry(fg="yellow", bg="blue", width=50)
+
+greeting.pack()
+button.pack()
+entry.pack()
+
+frame = tk.Frame(master=window, relief=tk.RAISED, borderwidth=5)
+frame.pack()
+
+textbox = tk.Text(fg="green", bg="yellow")
+textbox.pack()
+
+window.mainloop()
